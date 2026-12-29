@@ -32,46 +32,46 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-28 by Central Bank of Argentina — 36 rates. Updated 2026-12-29.</summary>
+<summary>Table as text: published 2026-12-29 by Central Bank of Argentina — 36 rates. Updated 2026-12-29.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | ARS | reference | 1059.826 |
-| AWG | ARS | reference | 910.614525 |
-| BOB | ARS | reference | 139.554795 |
-| BRL | ARS | reference | 286.684137 |
-| CAD | ARS | reference | 1134.228655 |
-| CHF | ARS | reference | 1884.17524 |
-| CLP | ARS | reference | 1.601698 |
-| CNH | ARS | reference | 243.909738 |
-| CNY | ARS | reference | 243.898789 |
-| COP | ARS | reference | 0.476617 |
-| CZK | ARS | reference | 70.865252 |
-| DKK | ARS | reference | 232.601281 |
-| EUR | ARS | reference | 1738.884 |
-| GBP | ARS | reference | 2079.88 |
-| HKD | ARS | reference | 207.958561 |
-| ILS | ARS | reference | 491.259795 |
-| INR | ARS | reference | 17.433379 |
-| JPY | ARS | reference | 10.020902 |
-| MXP | ARS | reference | 81.900493 |
-| NIO | ARS | reference | 44.231098 |
-| NOK | ARS | reference | 163.830621 |
-| NZD | ARS | reference | 875.473 |
-| PEN | ARS | reference | 465.9406 |
-| PYG | ARS | reference | 0.263345 |
-| REF | ARS | reference | 1629.996 |
-| RSD | ARS | reference | 14.803741 |
-| RUB | ARS | reference | 19.778529 |
-| SEK | ARS | reference | 154.998954 |
-| SGD | ARS | reference | 1252.401076 |
-| TRY | ARS | reference | 31.561012 |
-| USD | ARS | reference | 1630 |
-| UYU | ARS | reference | 39.405009 |
-| VEB | ARS | reference | 1.72575471 |
-| VND | ARS | reference | 0.062750231 |
-| XDR | ARS | reference | 2164.1836 |
-| ZAR | ARS | reference | 91.314992 |
+| AUD | ARS | reference | 1059.3387 |
+| AWG | ARS | reference | 910.055866 |
+| BOB | ARS | reference | 139.349872 |
+| BRL | ARS | reference | 286.942277 |
+| CAD | ARS | reference | 1131.40714 |
+| CHF | ARS | reference | 1876.944348 |
+| CLP | ARS | reference | 1.5869 |
+| CNH | ARS | reference | 244.25352 |
+| CNY | ARS | reference | 244.169315 |
+| COP | ARS | reference | 0.47615 |
+| CZK | ARS | reference | 70.675517 |
+| DKK | ARS | reference | 231.740974 |
+| EUR | ARS | reference | 1732.2786 |
+| GBP | ARS | reference | 2074.2057 |
+| HKD | ARS | reference | 207.854846 |
+| ILS | ARS | reference | 490.973206 |
+| INR | ARS | reference | 17.408719 |
+| JPY | ARS | reference | 10.012908 |
+| MXP | ARS | reference | 81.836678 |
+| NIO | ARS | reference | 44.194608 |
+| NOK | ARS | reference | 162.872312 |
+| NZD | ARS | reference | 873.7956 |
+| PEN | ARS | reference | 464.817668 |
+| PYG | ARS | reference | 0.25937 |
+| REF | ARS | reference | 1629.9718 |
+| RSD | ARS | reference | 14.746205 |
+| RUB | ARS | reference | 19.823547 |
+| SEK | ARS | reference | 154.287663 |
+| SGD | ARS | reference | 1252.113759 |
+| TRY | ARS | reference | 31.523155 |
+| USD | ARS | reference | 1629 |
+| UYU | ARS | reference | 39.304913 |
+| VEB | ARS | reference | 1.72373346 |
+| VND | ARS | reference | 0.062723807 |
+| XDR | ARS | reference | 2163.45861 |
+| ZAR | ARS | reference | 90.946141 |
 
 </details>
 
